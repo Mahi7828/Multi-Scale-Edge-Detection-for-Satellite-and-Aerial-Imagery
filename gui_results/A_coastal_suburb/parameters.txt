@@ -1,0 +1,9 @@
+image: C:\Users\User\OneDrive\Desktop\GUI\samples\WhatsApp Image 2026-11-09 at 19.44.55.jpeg
+mode: both
+sigma: 2.0
+sigmas: [5.0, 4.0, 3.0, 2.0, 1.0]
+t_high: 0.1
+t_low: 0.05
+min_len: 10
+radius: 1
+carry: False

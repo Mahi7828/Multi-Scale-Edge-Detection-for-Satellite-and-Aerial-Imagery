@@ -1,0 +1,12 @@
+map,sigma,edge_density_percent
+user_sigma,2.0,25.681
+raw,5.0,11.2368
+raw,4.0,13.8594
+raw,3.0,18.0984
+raw,2.0,25.681
+raw,1.0,40.0094
+tracked,5.0,11.2368
+tracked,4.0,10.9951
+tracked,3.0,11.5206
+tracked,2.0,12.9163
+tracked,1.0,17.8298
